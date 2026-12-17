@@ -1,0 +1,33 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!-- NOTICE: This file created by an LLM coding system on 2026-12-17. -->
+<!-- Pandoc template for the CS 107 syllabus. The site's design is an homage
+     to the early web (NCSA HTTPd), so the syllabus page wears the same skin:
+     plain HTML 2.0 document structure, no stylesheet, HR and ADDRESS markers.
+     Built by build.sh into docs/syllabus/index.html and served at
+     https://docomputing.fun/syllabus/ -->
+<HTML>
+<HEAD>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<TITLE>$if(title)$$title$$else$$course$ Syllabus$endif$</TITLE>
+<link rel="canonical" href="https://docomputing.fun/syllabus/">
+</HEAD>
+<BODY>
+<H1>$course$: $course-title$</H1>
+<P>$term$ &middot; $college$ &middot; $credit-hours$</P>
+<HR>
+<P>This syllabus was generated $created$.
+<A HREF="syllabus.pdf">PDF version</A> &middot;
+<A HREF="https://docomputing.fun/">Course site</A></P>
+$if(toc)$
+$toc$
+$endif$
+$body$
+$if(instructor-email)$
+<HR>
+<ADDRESS>
+Questions or concerns? <A HREF="mailto:$instructor-email$">$instructor-name$</A>
+</ADDRESS>
+$endif$
+</BODY>
+</HTML>

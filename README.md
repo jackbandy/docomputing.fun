@@ -3,7 +3,8 @@
 Course site for CS 107 (Introduction to Computing and Programming) at the University of Illinois Chicago, published at https://docomputing.fun/.
 
 `docs/index.html` is home page. Stay tuned for more...
-```
+
+The syllabus lives in `syllabus_source/` (`syllabus.md` single source of truth, plus Pandoc templates and `build.sh`). Run `./syllabus_source/build.sh` to publish `docs/syllabus/index.html` and `docs/syllabus/syllabus.pdf`, served at https://docomputing.fun/syllabus/.
 
 ## Credits
 
