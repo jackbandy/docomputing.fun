@@ -23,6 +23,7 @@ pandoc "$INPUT" \
   --lua-filter "$SOURCE_DIR/underline.lua" \
   --standalone \
   --template "$SOURCE_DIR/template.html" \
+  --wrap=none \
   --toc \
   --toc-depth=1 \
   --metadata created="$CREATED" \
