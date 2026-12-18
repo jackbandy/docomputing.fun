@@ -4,7 +4,9 @@ Course site for CS 107 (Introduction to Computing and Programming) at the Univer
 
 `docs/index.html` is home page. Stay tuned for more...
 
-The syllabus lives in `syllabus_source/` (`syllabus.md` single source of truth, plus Pandoc templates and `build.sh`). Run `./syllabus_source/build.sh` to publish `docs/syllabus/index.html` and `docs/syllabus/syllabus.pdf`, served at https://docomputing.fun/syllabus/.
+Term pages use the term code as the path, e.g. `docs/sp27/` for Spring 2027 (`https://docomputing.fun/sp27/`).
+
+The syllabus lives in `syllabus_source/` (`syllabus.md` single source of truth, plus Pandoc templates and `build.sh`). Run `./syllabus_source/build.sh` to publish `docs/sp27/syllabus/index.html` and `docs/sp27/syllabus/syllabus.pdf`, served at https://docomputing.fun/sp27/syllabus/. `docs/syllabus/` is a redirect stub for the syllabus's first URL.
 
 ## Credits
 

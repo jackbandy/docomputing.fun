@@ -10,12 +10,10 @@
 
 The build uses Pandoc and XeLaTeX to publish:
 
-- `../docs/syllabus/index.html`
-- `../docs/syllabus/syllabus.pdf`
+- `../docs/sp27/syllabus/index.html`
+- `../docs/sp27/syllabus/syllabus.pdf`
 
-Both outputs are committed, so GitHub Pages serves them at
-`https://docomputing.fun/syllabus/` (the `/syllabus` URL redirects to the
-trailing-slash directory).
+Both outputs are committed, so GitHub Pages serves them at `https://docomputing.fun/sp27/syllabus/` (the `/sp27/syllabus` URL redirects to the trailing-slash directory). The syllabus was first published at `/syllabus/`; `docs/syllabus/index.html` is now a hand-written redirect stub to the term URL, not a build output.
 
 ## Notes
 

@@ -5,7 +5,7 @@
 set -euo pipefail
 
 SOURCE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-OUTPUT_DIR="$SOURCE_DIR/../docs/syllabus"
+OUTPUT_DIR="$SOURCE_DIR/../docs/sp27/syllabus"
 INPUT="$SOURCE_DIR/syllabus.md"
 CREATED="$(TZ=America/Chicago date '+%B %-d, %Y at %-I:%M %p %Z')"
 
@@ -38,6 +38,6 @@ pandoc "$INPUT" \
   -o "$OUTPUT_DIR/syllabus.pdf"
 
 # Both outputs are committed so GitHub Pages serves them at
-# https://docomputing.fun/syllabus/ (see syllabus_source/README.md).
+# https://docomputing.fun/sp27/syllabus/ (see syllabus_source/README.md).
 echo "Published $OUTPUT_DIR/index.html"
 echo "Published $OUTPUT_DIR/syllabus.pdf"
