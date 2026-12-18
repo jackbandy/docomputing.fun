@@ -1,4 +1,4 @@
--- NOTICE: This file modified by an LLM coding system on 2026-05-26.
+-- NOTICE: This file modified by an LLM-based coding tool on 2026-05-26.
 
 -- Pandoc Lua filter: turns spans with class "underline" into \uline for
 -- LaTeX/PDF output, and preserves the class for HTML so CSS can style it.

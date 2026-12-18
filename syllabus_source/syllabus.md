@@ -1,5 +1,5 @@
 ---
-# NOTICE: This file created by an LLM coding system on 2026-12-17 as a
+# NOTICE: This file created by an LLM-based coding tool on 2026-12-17 as a
 # scaffold. Review, edit, and replace every TODO below before publishing.
 title: "CS 107 Syllabus"
 course: "CS 107"

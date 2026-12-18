@@ -1,6 +1,6 @@
-*NOTICE: This file created by an LLM coding system on 2026-12-17.*
+*NOTICE: This file created by an LLM-based coding tool on 2026-12-17.*
 
-# Syllabus Source
+# Syllabus and Schedule Source
 
 `syllabus.md` is the editable syllabus (single source of truth). Run:
 
@@ -10,10 +10,13 @@
 
 The build uses Pandoc and XeLaTeX to publish:
 
+- `../docs/sp27/index.html` — the term page, rendered from `schedule_sp27.md`
+  (the SP27 schedule source) through `schedule_template.html`
 - `../docs/sp27/syllabus/index.html`
 - `../docs/sp27/syllabus/syllabus.pdf`
 
-Both outputs are committed, so GitHub Pages serves them at `https://docomputing.fun/sp27/syllabus/` (the `/sp27/syllabus` URL redirects to the trailing-slash directory). The syllabus was first published at `/syllabus/`; `docs/syllabus/index.html` is now a hand-written redirect stub to the term URL, not a build output.
+The HTML syllabus output is committed, so GitHub Pages serves the schedule at
+`https://docomputing.fun/sp27/` (also the first syllabus URL, hence `docs/syllabus/index.html`'s redirect stub), and the syllabus at `https://docomputing.fun/sp27/syllabus/`.
 
 ## Notes
 
@@ -31,6 +34,8 @@ Both outputs are committed, so GitHub Pages serves them at `https://docomputing.
   standalone document.
 - The build stamp and the HTML/course-site links live in the PDF's running
   footer on every page, alongside the page number — not in the title block.
+- `build.sh` renders `schedule_sp27.md` to `docs/sp27/index.html` via
+  `schedule_template.html` (same NCSA-style skin, with a week-level TOC).
 - When the weekly schedule is ready, this can adopt the CSV-driven
   `schedule.lua` approach from the CS 377 syllabus (a `docs/_data/schedule.csv`
   expanded into a table by a Pandoc filter). Until then the schedule section

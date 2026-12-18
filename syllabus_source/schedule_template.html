@@ -1,0 +1,69 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!-- NOTICE: This file created by an LLM-based coding tool on 2026-12-20. -->
+<!-- Pandoc template for term schedule pages. The site's design is an homage
+     to the early web (NCSA HTTPd), so the schedule wears the same skin as the
+     syllabus: plain HTML 2.0 document structure, no stylesheet, HR and
+     ADDRESS markers. Built by build.sh into docs/sp27/index.html and served
+     at https://docomputing.fun/sp27/ -->
+<HTML>
+<HEAD>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<TITLE>$title$</TITLE>
+<link rel="canonical" href="https://docomputing.fun/sp27/">
+<meta name="description" content="Schedule for $course$: $course-title$. $term$, University of Illinois Chicago.">
+<meta property="og:title" content="$title$">
+<meta property="og:description" content="Schedule for $course$: $course-title$. $term$, University of Illinois Chicago.">
+<meta property="og:url" content="https://docomputing.fun/sp27/">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="docomputing.fun">
+</HEAD>
+<BODY>
+<P><A HREF="/">Course site home</A><BR>
+<A HREF="syllabus/">Syllabus</A></P>
+<HR>
+$if(toc)$
+$toc$
+<HR>
+$endif$
+$body$
+
+<HR>
+<ADDRESS>
+This schedule was generated $created$.
+<A HREF="/">Course site home</A> | <A HREF="syllabus/">Syllabus</A>
+</ADDRESS>
+<SCRIPT>
+// Add a paragraph under the page's title (first h1) with a link labeled with
+// the visitor's date, pointing at the dated meeting heading (h3) closest to
+// it; ties go to the upcoming one. Headings give month and day only, so the
+// year comes from the term metadata. Without JavaScript nothing is added.
+(function () {
+  var title = document.getElementsByTagName("h1")[0];
+  var year = ("$term$".match(/\d{4}/) || [])[0];
+  if (!title || !year) return;
+  var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var best = null, bestDist = Infinity;
+  var heads = document.getElementsByTagName("h3");
+  for (var i = 0; i < heads.length; i++) {
+    var m = heads[i].textContent.match(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\.?\s+(\d{1,2})\b/);
+    if (!m || !heads[i].id) continue;
+    var gap = Math.round((new Date(+year, months.indexOf(m[1]), +m[2]) - today) / 864e5);
+    var dist = Math.abs(gap);
+    if (dist < bestDist || (dist === bestDist && gap > 0)) { best = heads[i]; bestDist = dist; }
+  }
+  if (!best) return;
+  var a = document.createElement("A");
+  a.href = "#" + best.id;
+  a.textContent = "Jump to today (" + today.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) + ") or closest date";
+  var p = document.createElement("P");
+  p.id = "jump-today";
+  p.appendChild(a);
+  title.parentNode.insertBefore(p, title.nextSibling);
+})();
+</SCRIPT>
+</BODY>
+</HTML>

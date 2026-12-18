@@ -3,17 +3,17 @@
 
 ## Key Dates
 
-From UIC Academic Calendar, Spring Semester 2027:
+From [UIC Academic Calendar](https://catalog.uic.edu/ucat/academic-calendar/), Spring Semester 2027:
 
-- January 11, M: "Instruction begins."
-- January 18, M: "Martin Luther King Jr. Day. No classes."
-- March 5, F: "Eight-week Part of Term A ends."
-- March 8, M: "Eight-week Part of Term B begins."
-- March 22-26, M-F: "Spring vacation. No classes."
-- April 30, F: "Instruction ends."
-- May 3-7, M-F: "Final examinations."
-- May 12, W: "Instructor grading deadline for 16-week courses (5 p.m.)"
-- May 17, M: "Grades available via my.UIC.edu"
+- January 11, M: Instruction begins.
+- January 18, M: Martin Luther King Jr. Day. No classes.
+- March 5, F: Eight-week Part of Term A ends.
+- March 8, M: Eight-week Part of Term B begins.
+- March 22-26, M-F: Spring vacation. No classes.
+- April 30, F: Instruction ends.
+- May 3-7, M-F: Final examinations.
+- May 12, W: Instructor grading deadline for 16-week courses (5 p.m.)
+- May 17, M: Grades available via my.UIC.edu
 
 ## Week 1 (Jan. 11)
 
