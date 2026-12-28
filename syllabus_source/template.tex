@@ -19,6 +19,9 @@
 \usepackage{booktabs}
 \usepackage{setspace}
 \usepackage{graphicx}
+% Every image keeps its aspect ratio, so the signal drawings are not stretched
+% to the full text height (copied from the CS 418 template, 2026-12-28).
+\setkeys{Gin}{keepaspectratio}
 \usepackage{float}
 \floatplacement{figure}{H}
 \usepackage[labelformat=empty]{caption}
@@ -68,6 +71,19 @@
 % Subsections: compact and bold
 \titleformat{\subsection}{\bfseries}{}{0em}{#1}
 \titlespacing*{\subsection}{0pt}{0.8\baselineskip}{0.35\baselineskip}
+
+% Signal aspects (copied from the CS 418 template, 2026-12-28): the drawing
+% sits beside the rule it stands for, the way you read a signal trackside —
+% aspect first, then what it tells you to do. signal.lua emits these macros.
+\newlength{\signalwidth}
+\setlength{\signalwidth}{1.1in}
+\newcommand{\signalaspectstart}{%
+  \par\medskip\noindent
+  \begin{minipage}[t]{\signalwidth}\vspace{0pt}}
+\newcommand{\signalaspectmid}{%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr\textwidth-\signalwidth-1.2em\relax}\vspace{0pt}}
+\newcommand{\signalaspectend}{\end{minipage}\par\medskip}
 
 % Longtable spacing and padding
 \setlength{\LTpre}{0.4\baselineskip}

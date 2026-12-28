@@ -11,7 +11,7 @@ SCHEDULE_INPUT="$SOURCE_DIR/schedule_sp27.md"
 SCHEDULE_OUTPUT="$SOURCE_DIR/../docs/sp27/index.html"
 CREATED="$(TZ=America/Chicago date '+%B %-d, %Y at %-I:%M %p %Z')"
 
-for command in pandoc xelatex; do
+for command in pandoc xelatex rsvg-convert; do
   if ! command -v "$command" >/dev/null 2>&1; then
     echo "Error: $command is required to build the syllabus." >&2
     exit 1
@@ -23,6 +23,7 @@ mkdir -p "$SYLLABUS_DIR"
 pandoc "$SYLLABUS_INPUT" \
   --from markdown+smart \
   --lua-filter "$SOURCE_DIR/underline.lua" \
+  --lua-filter "$SOURCE_DIR/signal.lua" \
   --standalone \
   --template "$SOURCE_DIR/template.html" \
   --wrap=none \
@@ -34,6 +35,7 @@ pandoc "$SYLLABUS_INPUT" \
 pandoc "$SYLLABUS_INPUT" \
   --from markdown+smart \
   --lua-filter "$SOURCE_DIR/underline.lua" \
+  --lua-filter "$SOURCE_DIR/signal.lua" \
   --template "$SOURCE_DIR/template.tex" \
   --pdf-engine=xelatex \
   --metadata created="$CREATED" \

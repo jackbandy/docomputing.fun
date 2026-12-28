@@ -28,6 +28,12 @@ The HTML syllabus output is committed, so GitHub Pages serves the schedule at
   (as the CS 418 syllabus does); `underline.lua` turns those into `\uline`
   for the PDF (`ulem` is loaded in `template.tex`) and keeps the class for
   HTML.
+- The AI policy's CTA signal blocks (`::: {.signal-aspect}`) use `signal.lua`
+  and the `\signalaspect*` macros in `template.tex`, both copied from the
+  CS 418 syllabus, to set each drawing beside its rule in the PDF. The HTML
+  has no stylesheet, so there the drawing sits above its rule at the
+  `{width=110}` attribute. Drawings live in `../docs/assets/signals/`;
+  pandoc needs `rsvg-convert` to turn them into PDF.
 - The PDF (`template.tex`) instead shares the gray-boxed heading style of the
   CS 418 and CS 377 syllabus PDFs — the two renderings are allowed to look
   different from each other: HTML wears the site skin, PDF travels as a
