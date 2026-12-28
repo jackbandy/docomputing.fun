@@ -1,9 +1,5 @@
 ---
-# NOTICE: This file created by an LLM-based coding tool on 2026-12-17 as a
-# scaffold, and substantially modified by an LLM-based coding tool on
-# 2026-12-28 (sections shared with the CS 418 and CS 377 syllabi copied in as
-# a starting point, plus sample text from the UIC CATE syllabus template as
-# downloaded that day). Review, edit, and replace every TODO below before publishing.
+
 title: "CS 107 Syllabus"
 course: "CS 107"
 course-title: "Introduction to Computing and Programming"
@@ -36,7 +32,7 @@ For technical questions about Canvas, email the Learning Technology Solutions te
 
 **Email Expectations**
 
-Students are responsible for all messages sent to UIC email and Canvas accounts. TODO: describe expected response times (e.g. within 24 hours on weekdays, not checked on weekends).
+Students are responsible for all messages sent to UIC email and Canvas accounts...
 
 **[Course Modality and Schedule]{.underline}**
 
@@ -71,21 +67,23 @@ Access and use of computing resources. Programming and program design. Problem s
 
 Is it still "worth it" to learn computing and programming in 2027? Aren't LLMs going to be doing all the coding pretty soon? Is this class outdated? Would your time be better spent somewhere else?
 
-Good questions! To address them meaningfully, we'll need to slow down a bit. You had *some* reason for enrolling in this course, and whatever that reason was, my job is now to help you learn more about computing and programming. This means providing you opportunities for discovery.
+Good questions! To address them meaningfully, we'll need to slow down a bit, and start from the beginning: you had *some* reason for enrolling in this course, right? Whatever that reason was, my job is now to help you learn more about computing and programming. This means providing you opportunities for discovery...
 
 ***Growth Mindset:***
 
-Course materials and exercises might be complex and challenging, but they are crucial to your intellectual and personal growth and development. Just like a challenging weight-lifting exercise is intended to strengthen your body, a challenging class exercise is intended to strengthen your mind.
+Course materials and exercises can be complex and challenging. This is purposeful: challenges are crucial to your intellectual and personal growth and development. Just like a challenging weight-lifting exercise is intended to strengthen your body, a challenging intellectual exercise is intended to strengthen your mind.
 
 As will be discussed in class, I try to keep exercises in the "zone of proximal development." This is a concept from educational psychology which basically says an exercise should not be too easy or too difficult. Again, this is kind of analogous to weight-lifting exercises: there is a "goldilocks" zone that is challenging enough to help you learn and grow, but not so challenging as to discourage you.
 
-If and when you need help, please reach out sooner rather than later! Your feedback is the best way for me to know if we are in the "zone of proximal development," or if something is too easy or too difficult.
+If and when you need help, please reach out sooner rather than later! Your feedback is the best way for us to know if we are in the "zone of proximal development," or if some things might be too easy or too difficult.
 
 ## [Learning Priorities (i.e. Course Goals)]{.underline}
 
 If we are successful, by the end of the semester, you will have proficiency in the following:
 
-* TODO: course goals, e.g. reading, writing, and debugging programs; problem-solving with data types, control structures, and modularity.
+* TODO
+* reading, writing, and debugging basic programs in C
+* problem-solving with data types, control structures, and modularity
 * Computational thinking. What can be automated?
 
 ## [Course Texts and Materials]{.underline}
@@ -94,19 +92,22 @@ TODO: required textbook(s), software, and accounts (e.g. PrairieLearn, Canvas).
 
 **Respect for Copyright**
 
-Slides and other reference materials are publicly available online under a Creative Commons license.
+Reference materials on the course site are publicly available online under a Creative Commons license.
 
-Please protect the integrity of other course materials and content: as a general rule of thumb, please do not upload course materials you did not create onto third-party websites, and do not share private content with anyone who is not enrolled in our course. This includes worksheets, rubrics, and any readings posted behind the Canvas login. If you have any questions about this, please ask.
+Please protect the integrity of other course materials: as a general rule of thumb, please do not upload course materials you did not create onto third-party website. Also, do not share private course content with anyone who is not enrolled in our course: this includes worksheets, quiz questions, homework questions, rubrics, and anything posted behind the Canvas login.
 
-The work you create for this course belongs to you. I may ask you to submit some exercises publicly through the course website, and I may ask to reuse your work as an example for future classes. You can always say "no" and choose to submit your work privately (i.e. only through Canvas).
+If you have any questions about this, please ask.
+
+Note that the work *you* create for this course always belongs to you. I may ask you to submit some exercises publicly, and/or for peer review, and I may ask to reuse your work as an example for future classes. You can always say "no" and choose to submit your work privately (i.e. only through Canvas).
 
 **Content Notices**
 
 This is a University course; as such, we will aim to discuss all topics with maturity, dignity, humanity, rigor, and respect.
 
-TODO: name any course topics or materials that may be distressing (the CS 418 version lists "sickness, death, war, politics, discrimination, surveillance, sex, violence, and related subjects"), or cut this paragraph. Please know that the goal is never to cause distress, but to meaningfully engage with real-world issues.
+Based on [The Beauty and Joy of Computing](https://bjc.berkeley.edu/curriculum/), we will start some class meetings with "Computing in the News." These stories may sometimes engage with topics such as sickness, death, war, politics, discrimination, surveillance, sex, violence, and related subjects. Please know that the intention is not to cause distress, but to meaningfully engage with real-world issues.
 
 Furthermore, some readings and other materials may expose you to ideas, subjects, or views that challenge you, cause you discomfort, or recall past negative experiences or traumas. I try to include content notices whenever appropriate. If you have suggested changes (i.e. if there is a place where you recommend adding a content notice), or you would like me to be aware of a specific topic of concern, please email or visit me during office hours.
+
 
 # III. Course Policies & Classroom Expectations
 
@@ -114,7 +115,7 @@ Furthermore, some readings and other materials may expose you to ideas, subjects
 
 **Assessments**
 
-TODO: point breakdown table (e.g. labs, quizzes, worksheets, exams, final exam).
+TODO: point breakdown table 
 
 **Grading Scale**
 
@@ -131,21 +132,21 @@ Instructions for every graded exercise will be posted before the work is due, us
 
 Unless an exercise says otherwise:
 
-- TODO: where and how each kind of exercise is submitted (e.g. labs, worksheets, quizzes, homeworks).
+- TODO: where and how each kind of exercise is submitted 
 
-Due dates for everything submitted online will be visible in Canvas (TODO: and/or PrairieLearn), and I plan to highlight them in class. See "Policy for Missed or Late Work" below for what happens when something is submitted late.
+Due dates for everything submitted online will be visible in Canvas (TODO: and/or PrairieLearn), and I plan to highlight them in class. See "Policy for Missed or Late Work" below for details about late submissions.
 
 **Midterm Grades**
 
 Grades in Canvas are kept current throughout the semester, so you can check where you stand at any point.
 
-Because CS 107 is a 100-level course, I will also report a midterm grade for every student to the Registrar. Your midterm grade will be your Canvas grade at that point, converted to a letter with the grading scale above. You can view it in Student Self-Service on [my.UIC.edu](https://my.uic.edu/) once the Registrar releases midterm grades (TODO: Spring 2027 release date, from the Registrar's [midterm grading page](https://registrar.uic.edu/uic-faculty-staff/grades/midterm-grading/)). Midterm grades "are not recorded on the student's permanent record and are advisory grades used for counseling purposes."
+Because CS 107 is a 100-level course, we will also report a midterm grade for every student to the Registrar. Your midterm grade will be your Canvas grade at that point, converted to a letter with the grading scale above. You can view it in Student Self-Service on [my.UIC.edu](https://my.uic.edu/) once the Registrar releases midterm grades (TODO: Spring 2027 release date, from the Registrar's [midterm grading page](https://registrar.uic.edu/uic-faculty-staff/grades/midterm-grading/)). Midterm grades "are not recorded on the student's permanent record and are advisory grades used for counseling purposes."
 
-If your midterm grade suggests you are at risk of not passing, I will email you directly so we have time to intervene. You are always welcome to come to drop-in hours to ask about your grade. Tips for interpreting midterm grades are on the [Office of Advising Development](https://advising.uic.edu/) website, and its [Student Resources](https://advising.uic.edu/student-resources/) page lists additional support.
+If your midterm grade suggests you are at risk of not passing, we will email you directly so you have time to intervene. You are always welcome to come to drop-in hours to ask about your grade. Tips for interpreting midterm grades are on the [Office of Advising Development](https://advising.uic.edu/) website, and its [Student Resources](https://advising.uic.edu/student-resources/) page lists additional support.
 
 **Final Exam**
 
-TODO: weight, date, time, room, permitted reference materials, and format. Scheduling follows the registrar's [schedule of final exams](https://apps.registrar.uic.edu/current_students/calendars/final-exams.php) and [exam policies](https://registrar.uic.edu/current_students/calendars/final_exam_schedule.html).
+TODO. Scheduling follows the registrar's [schedule of final exams](https://apps.registrar.uic.edu/current_students/calendars/final-exams.php) and [exam policies](https://registrar.uic.edu/current_students/calendars/final_exam_schedule.html).
 
 Please email me ([jxb@uic.edu](mailto:jxb@uic.edu)) with any questions or concerns.
 
@@ -165,7 +166,7 @@ If you anticipate any difficulty meeting a due date, contact the instructor as s
 
 The activities we do during class are essential to your learning in this course, so you should make every effort to attend all class meetings and to arrive to class on time. I recognize, however, that illness, personal emergencies, university obligations, religious observances, and other circumstances may sometimes cause you to be late to class or prevent your attendance entirely.
 
-TODO: attendance expectations, how flexibility is built in, how attendance is evaluated, and what counts as excessive absence (the CATE template leaves these as blanks to fill in).
+Details TODO
 
 If you anticipate problems with your attendance, please contact me so we can make a plan to support your learning.
 
@@ -177,7 +178,7 @@ As of right now I do not plan to record class sessions this semester. If this ch
 
 Similarly, please do not record any video or audio from class without permission.
 
-Please do not wear glasses or other devices that record audio and/or video. If you need to make an arrangement to use a wearable computer of some kind, please come see me.
+Please do not use glasses or other wearable devices to record audio and/or video without permission. If you need to make an arrangement to use a wearable computer of some kind, please come see me.
 
 **[Classroom Conduct and In-Class Technology]{.underline}**
 
@@ -195,11 +196,15 @@ By submitting your assignments for grading you acknowledge these terms, you decl
 
 **[Use of Generative Artificial Intelligence]{.underline}**
 
-**TLDR:** most of this course is double red: no AI/LLM use.
+**TLDR:** for most of this course, AI/LLM use will be prohibited ("double red")
 
-For individual exercise policies, this course uses CTA rail signals. Most of the course is double red, and each exercise will indicate which of these three applies:
+Ultimately, you are in control of your own learning, and I have very limited tools when it comes to enforcing policies for AI/LLM usage (TODO add sources abt "detectors").
 
-### Double red — "stop and stay"
+At this point, all I can say is... TODO.
+
+Most exercises in the course are "double red," meaning AI/LLM use is prohibited, and you should work through the exercise to learn important concepts with your own brain. For individual exercise policies this course uses CTA rail signals, and each exercise will indicate which of these three applies:
+
+### Double red: "stop and stay"
 
 ::: {.signal-aspect}
 ![Two red lamps stacked vertically. CTA rulebook: "Stop and stay."](../../assets/signals/signal-01-stop-stay.svg){width=110}\
@@ -209,7 +214,7 @@ For individual exercise policies, this course uses CTA rail signals. Most of the
 :::
 :::
 
-### Yellow over red — "proceed with caution, prepared to stop"
+### Yellow over red: "proceed with caution, prepared to stop"
 
 ::: {.signal-aspect}
 ![A yellow lamp above a red lamp. CTA rulebook: "Proceed with caution on main route, prepared to stop at next signal."](../../assets/signals/signal-02-caution-main.svg){width=110}\
@@ -219,7 +224,7 @@ For individual exercise policies, this course uses CTA rail signals. Most of the
 :::
 :::
 
-### Double yellow — "proceed with caution at restricted speed"
+### Double yellow: "proceed with caution at restricted speed"
 
 ::: {.signal-aspect}
 ![Two yellow lamps stacked vertically. CTA rulebook: "Proceed with caution at restricted speed."](../../assets/signals/signal-09-caution-restricted.svg){width=110}\
@@ -231,15 +236,15 @@ For individual exercise policies, this course uses CTA rail signals. Most of the
 
 Just for fun, here is [[the full set of eleven signals]{.underline}](https://docomputing.fun/assets/signals/signals-only.pdf) from the 1973 CTA rulebook.
 
-Note that use of AI/LLMs is never required. Please ask if you have any questions or uncertainties - when in doubt, it is better to check first.
+Note that use of AI/LLMs is never required. Please ask if you have any questions or uncertainties. It is better to check first if you're in doubt!
 
 ### Citing your use of AI/LLMs
 
-Whenever the signal is yellow over red or double yellow, if you do use an AI/LLM-based tool, include a citation, and be specific:
+Whenever the signal is yellow over red or double yellow, if you do choose to use an AI/LLM-based tool, include a citation and be specific:
 
-> I used [tool and version] to [what you asked it to do]. My prompt was: [prompt, or a summary if it was long]. Here is what I did with the output: [what you kept, changed, or threw away].
+> I used [tool and version] to [what you asked it to do]. My prompt was: [prompt, or a summary if it was long]. Here is what I did with the output: [what you kept / changed / removed].
 
-This policy is my current best judgment as of December 2026, and it will keep evolving, maybe even during this semester. I am genuinely curious about evidence-based arguments for various different policies - if you see them, bring them to class so we can discuss!
+This policy is my current best judgment as of December 2026, and it will keep evolving, maybe even during this very semester. I am genuinely curious about evidence-based arguments for various different policies - if you see something compelling, bring it to class so we can discuss!
 
 See also the [CATE Teaching Guide on Creating AI Policies for Teaching and Learning](https://teaching.uic.edu/cate-teaching-guides/digital-learning/creating-ai-policies-for-teaching-and-learning/).
 
@@ -251,25 +256,27 @@ Federal law (the [[Family Educational Rights and Privacy Act]{.underline}](https
 
 # IV. Course Schedule
 
-TODO: weekly schedule. When the term plan is ready, this can become a table built from `docs/_data/schedule.csv` the way the CS 377 syllabus does it (see `syllabus_source/README.md` there); for now, list weeks and topics by hand.
+TODO: weekly schedule.
 
 # V. Accommodations
 
 ## [Disability Accommodation Procedures]{.underline}
 
-UIC is committed to full inclusion and participation of people with disabilities in all aspects of university life. If you face or anticipate disability-related barriers while at UIC, you should connect with the Disability Resource Center (DRC) at [drc.uic.edu](https://drc.uic.edu/), [drc@uic.edu](mailto:drc@uic.edu), or at (312) 413-2183 to create a plan for reasonable accommodations. In order to receive accommodations, you will need to disclose the disability to the DRC, complete an interactive registration process with the DRC, and provide me with a Letter of Accommodation (LOA). Letters of Accommodations can be presented at any point of the semester and, unless otherwise noted, do not expire once obtained. Upon receipt of an LOA, I will gladly work with you and the DRC to implement approved accommodations.
+UIC is committed to full inclusion and participation of people with disabilities in all aspects of university life. If you face or anticipate disability-related barriers while at UIC, connect with the Disability Resource Center (DRC) at [drc.uic.edu](https://drc.uic.edu/), [drc@uic.edu](mailto:drc@uic.edu), or at (312) 413-2183 to create a plan for reasonable accommodations. In order to receive accommodations, you will need to disclose the disability to the DRC, complete an interactive registration process with the DRC, and provide me with a Letter of Accommodation (LOA). Letters of Accommodations can be presented at any point of the semester and, unless otherwise noted, do not expire once obtained. Upon receipt of an LOA, I will gladly work with you and the DRC to implement approved accommodations.
 
 ## [Religious Accommodations]{.underline}
 
-I will make every effort to avoid scheduling exams or requiring student projects be submitted on [[religious holidays]{.underline}](https://oae.uic.edu/religious-calendar/). If you wish to observe your religious holidays, please notify me by the tenth day of the semester of the date when you will be absent unless the religious holiday is observed on or before the tenth day of the semester. In such cases, please notify me at least five days in advance of the date when you will be absent. I will make every reasonable effort to honor your request and not penalize you for missing the class. If an examination or project is due during your absence, you will be given an exam or assignment equivalent to the one completed by those students in attendance. Students may appeal through [[campus grievance procedures]{.underline}](https://oae.uic.edu/religious/) for religious accommodations.
+I will make every effort to avoid scheduling exams or requiring student projects be submitted on [[religious holidays]{.underline}](https://oae.uic.edu/religious-calendar/). If you wish to observe religious holidays, please notify me by the tenth day of the semester of the date when you will be absent, unless the religious holiday is observed on or before the tenth day of the semester. In such cases, please notify me as soon as possible, and note the date when you will be absent. I will make every reasonable effort to honor your request and avoid penalizing you for missing the class. If an examination or project is due during your absence, you will be given an exam or assignment equivalent to the one completed by those students in attendance. Students may appeal through [[campus grievance procedures]{.underline}](https://oae.uic.edu/religious/) for religious accommodations.
 
-*Both from the [UIC CATE syllabus template](https://teaching.uic.edu/cate-teaching-guides/syllabus-course-design/syllabus/): the disability statement was written by the Disability Resource Center, and the religious holidays policy was approved by the UIC Senate.*
+*Based on the [UIC CATE syllabus template](https://teaching.uic.edu/cate-teaching-guides/syllabus-course-design/syllabus/). Original disability statement written by the Disability Resource Center; religious holidays policy approved by the UIC Senate.*
 
 # VI. Classroom Environment
 
 ## [Inclusive Community]{.underline}
 
-UIC values diversity and inclusion. Regardless of age, disability, ethnicity, race, gender, gender identity, sexual orientation, socioeconomic status, geographic background, religion, political ideology, language, or culture, we expect all members of this class to contribute to a respectful, welcoming, and inclusive environment for every other member of our class. If there are aspects of the instruction or design of this course that result in barriers to your inclusion, engagement, accurate assessment or achievement, please notify me as soon as possible.
+UIC values diversity and inclusion. Regardless of age, disability, ethnicity, race, gender, gender identity, sexual orientation, socioeconomic status, geographic background, religion, political ideology, language, or culture, we expect all members of this class to contribute to a respectful, welcoming, and inclusive environment for every other member of our class.
+
+If there are aspects of the course (materials, instruction, design, schedule, etc.) that result in barriers to your inclusion, engagement, accurate assessment, and/or achievement, please notify me as soon as possible.
 
 *From the [UIC CATE syllabus template](https://teaching.uic.edu/cate-teaching-guides/syllabus-course-design/syllabus/).*
 
@@ -328,7 +335,7 @@ UIC is committed to supporting student parents through the Little Sparks Program
 
 # VIII. Disclaimer
 
-This syllabus is intended to give guidance on what may be covered during the semester and will be followed as closely as possible. However, the instructor reserves the right to modify, supplement, and make changes as course needs arise. Significant changes will be communicated in advance as in-class announcements and in writing via Canvas Announcements and email.
+This syllabus is intended to give guidance on what may be covered during the semester and will be followed as closely as possible. However, the instructor reserves the right to modify, supplement, and/or make changes as course needs arise throughout the semester. Significant changes will be communicated in advance as in-class announcements and in writing via Canvas Announcements and/or email.
 
 ---
 
