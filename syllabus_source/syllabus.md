@@ -146,7 +146,7 @@ If your midterm grade suggests you are at risk of not passing, we will email you
 
 **Final Exam**
 
-TODO. Scheduling follows the registrar's [schedule of final exams](https://apps.registrar.uic.edu/current_students/calendars/final-exams.php) and [exam policies](https://registrar.uic.edu/current_students/calendars/final_exam_schedule.html).
+The final exam is scheduled for **Thursday, May 6, 2027, 10:30 AM–12:30 PM**, following the registrar's standard final exam slot for MWF 11:00 AM classes. The exam room will be announced. Scheduling follows the registrar's [schedule of final exams](https://apps.registrar.uic.edu/current_students/calendars/final-exams.php) and [exam policies](https://registrar.uic.edu/current_students/calendars/final_exam_schedule.html).
 
 Please email me ([jxb@uic.edu](mailto:jxb@uic.edu)) with any questions or concerns.
 
@@ -256,7 +256,29 @@ Federal law (the [[Family Educational Rights and Privacy Act]{.underline}](https
 
 # IV. Course Schedule
 
-TODO: weekly schedule.
+Below is the weekly overview. For the day-by-day schedule, see the [course schedule](https://docomputing.fun/sp27/).
+
+TODO: weekly schedule. Placeholder below lists the weeks and dates; topics TBD.
+
+| **Week** | **Dates** | **Topic** |
+|:---------|:---------|:---------|
+| Week 1 | Jan 11–15 | TBD |
+| Week 2 | Jan 18–22 | TBD |
+| Week 3 | Jan 25–29 | TBD |
+| Week 4 | Feb 1–5 | TBD |
+| Week 5 | Feb 8–12 | TBD |
+| Week 6 | Feb 15–19 | TBD |
+| Week 7 | Feb 22–26 | TBD |
+| Week 8 | Mar 1–5 | TBD |
+| Week 9 | Mar 8–12 | TBD |
+| Week 10 | Mar 15–19 | TBD |
+| Spring Break | Mar 22–26 | No classes |
+| Week 11 | Mar 29–Apr 2 | TBD |
+| Week 12 | Apr 5–9 | TBD |
+| Week 13 | Apr 12–16 | TBD |
+| Week 14 | Apr 19–23 | TBD |
+| Week 15 | Apr 26–30 | TBD |
+| Finals Week | May 3–7 | Final exam (date TBD) |
 
 # V. Accommodations
 

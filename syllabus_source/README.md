@@ -42,7 +42,5 @@ The HTML syllabus output is committed, so GitHub Pages serves the schedule at
   footer on every page, alongside the page number — not in the title block.
 - `build.sh` renders `schedule_sp27.md` to `docs/sp27/index.html` via
   `schedule_template.html` (same NCSA-style skin, with a week-level TOC).
-- When the weekly schedule is ready, this can adopt the CSV-driven
-  `schedule.lua` approach from the CS 377 syllabus (a `docs/_data/schedule.csv`
-  expanded into a table by a Pandoc filter). Until then the schedule section
-  is a plain TODO.
+- The syllabus holds the weekly overview; the day-by-day schedule lives on
+  its own page, `docs/sp27/index.html`, rendered from `schedule_sp27.md`.
