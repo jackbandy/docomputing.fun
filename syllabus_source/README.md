@@ -44,3 +44,5 @@ The HTML syllabus output is committed, so GitHub Pages serves the schedule at
   `schedule_template.html` (same NCSA-style skin, with a week-level TOC).
 - The syllabus holds the weekly overview; the day-by-day schedule lives on
   its own page, `docs/sp27/index.html`, rendered from `schedule_sp27.md`.
+  `schedule_sp27.md` is organized by unit, week, and dated day entry; each day
+  has a stable anchor (`#day-YYYY-MM-DD`) in the published page.

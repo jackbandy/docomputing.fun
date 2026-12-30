@@ -36,24 +36,21 @@ This schedule was generated $created$.
 </ADDRESS>
 <SCRIPT>
 // Add a paragraph under the page's title (first h1) with a link labeled with
-// the visitor's date, pointing at the dated meeting heading (h3) closest to
-// it; ties go to the upcoming one. Headings give month and day only, so the
-// year comes from the term metadata. Without JavaScript nothing is added.
+// the visitor's date, pointing at the day entry (id="day-YYYY-MM-DD") closest
+// to it; ties go to the upcoming one. Without JavaScript nothing is added.
 (function () {
   var title = document.getElementsByTagName("h1")[0];
-  var year = ("$term$".match(/\d{4}/) || [])[0];
-  if (!title || !year) return;
-  var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  if (!title) return;
   var now = new Date();
   var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   var best = null, bestDist = Infinity;
-  var heads = document.getElementsByTagName("h3");
-  for (var i = 0; i < heads.length; i++) {
-    var m = heads[i].textContent.match(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\.?\s+(\d{1,2})\b/);
-    if (!m || !heads[i].id) continue;
-    var gap = Math.round((new Date(+year, months.indexOf(m[1]), +m[2]) - today) / 864e5);
+  var days = document.querySelectorAll('[id^="day-"]');
+  for (var i = 0; i < days.length; i++) {
+    var m = days[i].id.match(/^day-(\d{4})-(\d{2})-(\d{2})$$/);
+    if (!m) continue;
+    var gap = Math.round((new Date(+m[1], +m[2] - 1, +m[3]) - today) / 864e5);
     var dist = Math.abs(gap);
-    if (dist < bestDist || (dist === bestDist && gap > 0)) { best = heads[i]; bestDist = dist; }
+    if (dist < bestDist || (dist === bestDist && gap > 0)) { best = days[i]; bestDist = dist; }
   }
   if (!best) return;
   var a = document.createElement("A");
